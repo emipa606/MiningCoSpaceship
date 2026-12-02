@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.Linq;
 using System.Text;
 using RimWorld;
 using UnityEngine;
@@ -35,13 +36,11 @@ public class Building_SpaceshipCargo : Building_Spaceship, ITrader
 
         foreach (var cell in this.OccupiedRect().Cells)
         {
-            foreach (var thing in cell.GetThingList(Map))
+            foreach (var thing in cell.GetThingList(Map).Where(thing =>
+                         TradeUtility.EverPlayerSellable(thing.def) && TraderKind.WillTrade(thing.def) &&
+                         !list.Contains(thing)))
             {
-                if (TradeUtility.EverPlayerSellable(thing.def) && TraderKind.WillTrade(thing.def) &&
-                    !list.Contains(thing))
-                {
-                    list.Add(thing);
-                }
+                list.Add(thing);
             }
         }
 

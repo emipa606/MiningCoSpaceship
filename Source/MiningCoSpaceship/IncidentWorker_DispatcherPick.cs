@@ -61,14 +61,12 @@ public class IncidentWorker_DispatcherPick : IncidentWorker
         if (map.Biome == Util_BiomeDefOf.TropicalRainforest || map.Biome == BiomeDef.Named("TropicalSwamp"))
         {
             var hediffDef = !(Rand.Value < 0.5f) ? Util_HediffDefOf.Malaria : HediffDef.Named("SleepingSickness");
+            foreach (var teamPawn in teamPawns)
             {
-                foreach (var teamPawn in teamPawns)
-                {
-                    teamPawn.health.AddHediff(hediffDef);
-                }
-
-                return;
+                teamPawn.health.AddHediff(hediffDef);
             }
+
+            return;
         }
 
         var value = Mathf.RoundToInt(Rand.Range(0.25f, 0.5f) * teamPawns.Count);

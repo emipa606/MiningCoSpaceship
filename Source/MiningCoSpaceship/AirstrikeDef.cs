@@ -25,5 +25,5 @@ public class AirstrikeDef : Def
 
     public readonly int ticksBeforeOverflightReducedSpeed = 240;
 
-    public readonly List<WeaponDef> weapons = new List<WeaponDef>();
+    public readonly List<WeaponDef> weapons = [];
 }

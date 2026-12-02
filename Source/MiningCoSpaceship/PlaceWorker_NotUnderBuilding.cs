@@ -1,3 +1,4 @@
+using System.Linq;
 using Verse;
 
 namespace Spaceship;
@@ -9,11 +10,11 @@ public class PlaceWorker_NotUnderBuilding : PlaceWorker
     {
         foreach (var cell in GenAdj.OccupiedRect(loc, rot, checkingDef.Size).Cells)
         {
-            foreach (var thing2 in cell.GetThingList(map))
+            foreach (var thingDef in cell.GetThingList(map).Select(thingy => thingy.def))
             {
-                if (thing2.def.category == ThingCategory.Building && thing2.def.building.isEdifice ||
-                    thing2.def == Util_ThingDefOf.LandingPad || thing2.def == Util_ThingDefOf.LandingPad.frameDef ||
-                    thing2.def == Util_ThingDefOf.LandingPad.blueprintDef)
+                if (thingDef.category == ThingCategory.Building && thingDef.building.isEdifice ||
+                    thingDef == Util_ThingDefOf.LandingPad || thingDef == Util_ThingDefOf.LandingPad.frameDef ||
+                    thingDef == Util_ThingDefOf.LandingPad.blueprintDef)
                 {
                     return new AcceptanceReport("SpaceAlreadyOccupied".Translate());
                 }

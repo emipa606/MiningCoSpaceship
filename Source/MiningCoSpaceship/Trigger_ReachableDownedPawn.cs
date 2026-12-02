@@ -29,12 +29,10 @@ public class Trigger_ReachableDownedPawn : Trigger
             return false;
         }
 
-        foreach (var ownedPawn in lord.ownedPawns)
+        if (lord.ownedPawns.Any(ownedPawn =>
+                !ownedPawn.CanReserveAndReach(randomReachableDownedPawn, PathEndMode.OnCell, Danger.Some)))
         {
-            if (!ownedPawn.CanReserveAndReach(randomReachableDownedPawn, PathEndMode.OnCell, Danger.Some))
-            {
-                return false;
-            }
+            return false;
         }
 
         var canReach = true;

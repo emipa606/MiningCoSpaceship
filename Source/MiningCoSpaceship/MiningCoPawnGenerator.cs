@@ -79,13 +79,7 @@ public static class MiningCoPawnGenerator
         {
             switch (defName)
             {
-                default:
-                    if (defName != "TropicalSwamp")
-                    {
-                        break;
-                    }
-
-                    goto case "Tundra";
+                case "TropicalSwamp":
                 case "Tundra":
                 case "BorealForest":
                 case "ColdBog":

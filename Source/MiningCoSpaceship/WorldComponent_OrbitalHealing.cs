@@ -1,6 +1,5 @@
 using System;
 using System.Collections.Generic;
-using System.Linq;
 using System.Text;
 using RimWorld;
 using RimWorld.Planet;
@@ -101,9 +100,9 @@ public class WorldComponent_OrbitalHealing(World world) : WorldComponent(world)
         var stringBuilder = new StringBuilder();
         if (healingPawns.Count == 1)
         {
-            var possessive = healingPawns.First().pawn.gender.GetPossessive();
-            var objective = healingPawns.First().pawn.gender.GetObjective();
-            text = "MCS.keeppawninfo".Translate(objective, possessive, healingPawns.First().pawn.Name.ToStringShort);
+            var possessive = healingPawns[0].pawn.gender.GetPossessive();
+            var objective = healingPawns[0].pawn.gender.GetObjective();
+            text = "MCS.keeppawninfo".Translate(objective, possessive, healingPawns[0].pawn.Name.ToStringShort);
         }
         else
         {
@@ -122,15 +121,7 @@ public class WorldComponent_OrbitalHealing(World world) : WorldComponent(world)
 
     public static bool HasAnyTreatableHediff(Pawn pawn)
     {
-        foreach (var hediff in pawn.health.hediffSet.hediffs)
-        {
-            if (isTreatableHediff(hediff))
-            {
-                return true;
-            }
-        }
-
-        return false;
+        return pawn.health.hediffSet.hediffs.Any(isTreatableHediff);
     }
 
     private static bool isTreatableHediff(Hediff hediff)

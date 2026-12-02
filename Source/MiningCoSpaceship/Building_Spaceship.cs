@@ -209,7 +209,7 @@ public abstract class Building_Spaceship : Building, IThingHolder
             return;
         }
 
-        if (RCellFinder.TryFindBestExitSpot(list.First(), out var invalid, TraverseMode.PassAllDestroyableThings))
+        if (RCellFinder.TryFindBestExitSpot(list[0], out var invalid, TraverseMode.PassAllDestroyableThings))
         {
             LordMaker.MakeNewLord(Util_Faction.MiningCoFaction, new LordJob_ExitMap(invalid), Map, list);
         }

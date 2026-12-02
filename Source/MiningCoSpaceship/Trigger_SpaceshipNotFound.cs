@@ -20,14 +20,6 @@ public class Trigger_SpaceshipNotFound : Trigger
             return true;
         }
 
-        foreach (var thing in thingList)
-        {
-            if (thing is Building_Spaceship)
-            {
-                return false;
-            }
-        }
-
-        return true;
+        return !thingList.Any(thing => thing is Building_Spaceship);
     }
 }

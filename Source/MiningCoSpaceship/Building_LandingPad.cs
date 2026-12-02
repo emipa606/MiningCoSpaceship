@@ -200,7 +200,7 @@ public class Building_LandingPad : Building
 
     public override void DeSpawn(DestroyMode mode = DestroyMode.Vanish)
     {
-        var unused = Map;
+        _ = Map;
         foreach (var cell in this.OccupiedRect().Cells)
         {
             cell.GetFirstThing(Map, Util_ThingDefOf.LandingPadBeacon)?.Destroy();

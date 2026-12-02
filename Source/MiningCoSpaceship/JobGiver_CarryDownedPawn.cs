@@ -19,15 +19,12 @@ public class JobGiver_CarryDownedPawn : ThinkNode_JobGiver
     {
         var lordToilEscortDownedPawn = pawn.GetLord().CurLordToil as LordToil_EscortDownedPawn;
         var nearestReachableDownedPawn = Util_DownedPawn.GetNearestReachableDownedPawn(pawn);
-        if (nearestReachableDownedPawn != null)
+        if (nearestReachableDownedPawn != null && lordToilEscortDownedPawn != null)
         {
-            if (lordToilEscortDownedPawn != null)
-            {
-                var job = JobMaker.MakeJob(Util_JobDefOf.JobDef_CarryDownedPawn, nearestReachableDownedPawn,
-                    lordToilEscortDownedPawn.Data.targetDestination);
-                job.count = 1;
-                return job;
-            }
+            var job = JobMaker.MakeJob(Util_JobDefOf.JobDef_CarryDownedPawn, nearestReachableDownedPawn,
+                lordToilEscortDownedPawn.Data.targetDestination);
+            job.count = 1;
+            return job;
         }
 
         lordToilEscortDownedPawn?.Notify_RescueEnded();

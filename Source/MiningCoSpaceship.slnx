@@ -3,4 +3,74 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="MiningCoSpaceship/MiningCo.-Spaceship.csproj" />
+  <Folder Name="/.github/">
+    <File Path="../.github/copilot-instructions.md" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/DutyDefs/">
+    <File Path="../1.7/Defs/DutyDefs/Duties_Dispatcher.xml" />
+    <File Path="../1.7/Defs/DutyDefs/Duties_MedicalSpaceship.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/JobDefs/">
+    <File Path="../1.7/Defs/JobDefs/Jobs_SpaceshipAndOrbitalRelay.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/SoundDefs/">
+    <File Path="../1.7/Defs/SoundDefs/AirStrike.xml" />
+    <File Path="../1.7/Defs/SoundDefs/SpaceshipLanding.xml" />
+    <File Path="../1.7/Defs/SoundDefs/SpaceshipTakingOff.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/ShipCategory.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Buildings/">
+    <File Path="../1.7/Defs/ThingDefs_Buildings/Building_AirStrikeBeacon.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Buildings/Building_LandingPad.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Buildings/Building_LandingPadBeacon.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Buildings/Building_OrbitalRelay.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Buildings/Building_Spaceships.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Buildings/Building_VulcanTurret.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Buildings/FlyingSpaceshipLanding.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Buildings/FlyingSpaceshipTakingOff.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Buildings/FlyingStrikeshipAirStrike.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/Keys.xml" />
+    <File Path="../Languages/English/Keyed/Messages.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/PawnKindDefs_Humanlikes/">
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_Base.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_Geologist.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_Guard.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_HeavyGuard.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_Medic.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_Miner.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_Officer.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_Pilot.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_Scout.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_ShockTrooper.xml" />
+    <File Path="../1.7/Defs/PawnKindDefs_Humanlikes/PawnKinds_Technician.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/AirStrikeDefs/">
+    <File Path="../1.7/Defs/AirStrikeDefs/AirStrikeDefs.xml" />
+    <File Path="../1.7/Defs/AirStrikeDefs/AmmoDefs.xml" />
+    <File Path="../1.7/Defs/AirStrikeDefs/WeaponDefs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/TraderKindDefs/">
+    <File Path="../1.7/Defs/TraderKindDefs/TraderKinds_Spaceship.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ThingDefs_Misc/">
+    <File Path="../1.7/Defs/ThingDefs_Misc/Apparel_Headgear.xml" />
+    <File Path="../1.7/Defs/ThingDefs_Misc/Weapon_VulcanGun.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Storyteller/">
+    <File Path="../1.7/Defs/Storyteller/Incidents_Map_Spaceships.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/WorkGiverDefs/">
+    <File Path="../1.7/Defs/WorkGiverDefs/WorkGivers.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/FactionDefs/">
+    <File Path="../1.7/Defs/FactionDefs/Factions.xml" />
+  </Folder>
 </Solution>

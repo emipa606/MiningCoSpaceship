@@ -104,12 +104,9 @@ public class Building_SpaceshipDamaged : Building_Spaceship
         var list = new List<Thing>();
         foreach (var item in GenRadial.RadialCellsAround(Position, def.specialDisplayRadius, true))
         {
-            foreach (var thing in item.GetThingList(Map))
+            foreach (var thing in item.GetThingList(Map).Where(thing => neededMaterials.Keys.Contains(thing.def)))
             {
-                if (neededMaterials.Keys.Contains(thing.def))
-                {
-                    list.Add(thing);
-                }
+                list.Add(thing);
             }
         }
 

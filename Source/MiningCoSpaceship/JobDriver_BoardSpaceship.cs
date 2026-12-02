@@ -17,7 +17,7 @@ public class JobDriver_BoardSpaceship : JobDriver
     protected override IEnumerable<Toil> MakeNewToils()
     {
         var spaceship = TargetThingA as Building_Spaceship;
-        yield return Toils_Goto.GotoCell(TargetIndex.A, PathEndMode.Touch).FailOn(() => spaceship.DestroyedOrNull());
+        yield return Toils_Goto.GotoCell(TargetIndex.A, PathEndMode.Touch).FailOn(spaceship.DestroyedOrNull);
         yield return new Toil
         {
             initAction = delegate

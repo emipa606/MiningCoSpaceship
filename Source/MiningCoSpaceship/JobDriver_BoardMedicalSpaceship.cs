@@ -18,9 +18,9 @@ public class JobDriver_BoardMedicalSpaceship : JobDriver
     {
         var medicalSpaceship = TargetThingA as Building_SpaceshipMedical;
         yield return Toils_Goto.GotoCell(TargetIndex.A, PathEndMode.Touch)
-            .FailOn(() => medicalSpaceship.DestroyedOrNull());
+            .FailOn(medicalSpaceship.DestroyedOrNull);
         yield return Toils_General.Wait(300).WithProgressBarToilDelay(medicalSpaceshipIndex)
-            .FailOn(() => medicalSpaceship.DestroyedOrNull());
+            .FailOn(medicalSpaceship.DestroyedOrNull);
         yield return new Toil
         {
             initAction = delegate
